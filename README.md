@@ -1,21 +1,63 @@
-# Next.js template
+# IMS Finance
 
-This is a Next.js template with shadcn/ui.
+Aplikasi leasing kendaraan berbasis Next.js untuk membuat kontrak pembiayaan, menghasilkan jadwal angsuran, mencatat pembayaran penuh, serta menghitung laporan jatuh tempo dan denda.
 
-## Adding components
+## Menjalankan mode demo
 
-To add components to your app, run the following command:
+Mode development menggunakan repository in-memory dan tidak memerlukan Supabase. Data kembali ke seed setiap proses server dimulai ulang.
 
 ```bash
-npx shadcn@latest add button
+npm install
+npm run dev
 ```
 
-This will place the ui components in the `components` directory.
+Buka `http://localhost:3000`. Seed awal berisi kontrak `AGR00001 / SUGUS`, jadwal 18 bulan, dan pembayaran Januari–Mei 2024.
 
-## Using components
+## Konfigurasi
 
-To use the components in your app, import them as follows:
+Salin `.env.example` menjadi `.env.local`.
 
-```tsx
-import { Button } from "@/components/ui/button";
+```env
+DATA_SOURCE="memory"
+APP_TIME_ZONE="Asia/Jakarta"
 ```
+
+Nilai sumber data:
+
+- `memory`: demo volatil tanpa database;
+- `prisma`: PostgreSQL melalui Prisma. Mode production wajib menggunakan nilai ini.
+
+Untuk Supabase, isi `DATABASE_URL` dengan pooled runtime connection dan `DIRECT_URL` dengan direct connection untuk Prisma CLI. Jangan memakai prefix `NEXT_PUBLIC_` pada kredensial database.
+
+```bash
+npm run prisma:generate
+npm run prisma:migrate:deploy
+npm run prisma:seed
+```
+
+## Verifikasi
+
+```bash
+npm run lint
+npm run typecheck
+npm run test
+npm run prisma:validate
+npm run build
+```
+
+Regression test memastikan kasus assessment menghasilkan:
+
+- tujuh angsuran jatuh tempo senilai Rp90.349.000 per 14 Agustus 2024;
+- keterlambatan 50 dan 20 hari untuk angsuran ke-6 dan ke-7;
+- total denda Rp903.490.
+
+## Struktur utama
+
+- `app/`: route, Server Components, loading/error states;
+- `features/`: domain finansial dan application services;
+- `repositories/memory/`: adapter demo serta seed;
+- `repositories/prisma/`: adapter Supabase PostgreSQL;
+- `prisma/`: schema, migration, dan seed production;
+- `components/`: UI primitives dan komponen fitur.
+
+Keputusan arsitektur dan implementasi terdokumentasi di `docs/superpowers/`.

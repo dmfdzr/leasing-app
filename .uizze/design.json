@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-08-18T22:26:21.3775603+07:00",
+  "title": "Design System: IMS Finance — Buku Besar Kontrak",
+  "extensions": {
+    "colorMeta": {
+      "background": {
+        "role": "neutral",
+        "displayName": "Mineral White",
+        "canonical": "#f3f5f2",
+        "tonalRamp": ["oklch(15% 0.008 145)", "oklch(26% 0.008 145)", "oklch(38% 0.008 145)", "oklch(50% 0.008 145)", "oklch(62% 0.008 145)", "oklch(74% 0.008 145)", "oklch(86% 0.008 145)", "oklch(95% 0.008 145)"]
+      },
+      "foreground": {
+        "role": "neutral",
+        "displayName": "Forest Ink",
+        "canonical": "#18221c",
+        "tonalRamp": ["oklch(15% 0.025 145)", "oklch(26% 0.025 145)", "oklch(38% 0.025 145)", "oklch(50% 0.025 145)", "oklch(62% 0.025 145)", "oklch(74% 0.025 145)", "oklch(86% 0.025 145)", "oklch(95% 0.025 145)"]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Ledger Paper",
+        "canonical": "#fbfcfa",
+        "tonalRamp": ["oklch(15% 0.005 145)", "oklch(26% 0.005 145)", "oklch(38% 0.005 145)", "oklch(50% 0.005 145)", "oklch(62% 0.005 145)", "oklch(74% 0.005 145)", "oklch(86% 0.005 145)", "oklch(95% 0.005 145)"]
+      },
+      "primary": {
+        "role": "primary",
+        "displayName": "Contract Maroon",
+        "canonical": "#8a3040",
+        "tonalRamp": ["oklch(15% 0.12 15)", "oklch(26% 0.12 15)", "oklch(38% 0.12 15)", "oklch(50% 0.12 15)", "oklch(62% 0.12 15)", "oklch(74% 0.12 15)", "oklch(86% 0.12 15)", "oklch(95% 0.12 15)"]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Quiet Sage",
+        "canonical": "#e8ece7",
+        "tonalRamp": ["oklch(15% 0.012 145)", "oklch(26% 0.012 145)", "oklch(38% 0.012 145)", "oklch(50% 0.012 145)", "oklch(62% 0.012 145)", "oklch(74% 0.012 145)", "oklch(86% 0.012 145)", "oklch(95% 0.012 145)"]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Ledger Rule",
+        "canonical": "#cfd7cf",
+        "tonalRamp": ["oklch(15% 0.014 145)", "oklch(26% 0.014 145)", "oklch(38% 0.014 145)", "oklch(50% 0.014 145)", "oklch(62% 0.014 145)", "oklch(74% 0.014 145)", "oklch(86% 0.014 145)", "oklch(95% 0.014 145)"]
+      },
+      "success": {
+        "role": "secondary",
+        "displayName": "Settled Green",
+        "canonical": "#277047",
+        "tonalRamp": ["oklch(15% 0.1 150)", "oklch(26% 0.1 150)", "oklch(38% 0.1 150)", "oklch(50% 0.1 150)", "oklch(62% 0.1 150)", "oklch(74% 0.1 150)", "oklch(86% 0.1 150)", "oklch(95% 0.1 150)"]
+      },
+      "warning": {
+        "role": "tertiary",
+        "displayName": "Due Amber",
+        "canonical": "#d99a35",
+        "tonalRamp": ["oklch(15% 0.11 75)", "oklch(26% 0.11 75)", "oklch(38% 0.11 75)", "oklch(50% 0.11 75)", "oklch(62% 0.11 75)", "oklch(74% 0.11 75)", "oklch(86% 0.11 75)", "oklch(95% 0.11 75)"]
+      },
+      "destructive": {
+        "role": "tertiary",
+        "displayName": "Arrears Red",
+        "canonical": "#b42335",
+        "tonalRamp": ["oklch(15% 0.15 20)", "oklch(26% 0.15 20)", "oklch(38% 0.15 20)", "oklch(50% 0.15 20)", "oklch(62% 0.15 20)", "oklch(74% 0.15 20)", "oklch(86% 0.15 20)", "oklch(95% 0.15 20)"]
+      },
+      "info": {
+        "role": "secondary",
+        "displayName": "Forward Teal",
+        "canonical": "#346a7a",
+        "tonalRamp": ["oklch(15% 0.07 220)", "oklch(26% 0.07 220)", "oklch(38% 0.07 220)", "oklch(50% 0.07 220)", "oklch(62% 0.07 220)", "oklch(74% 0.07 220)", "oklch(86% 0.07 220)", "oklch(95% 0.07 220)"]
+      }
+    },
+    "typographyMeta": {
+      "ui": {
+        "displayName": "Operational UI",
+        "purpose": "Segoe UI Variable untuk heading, label, navigasi, dan teks operasional yang rapat."
+      },
+      "data": {
+        "displayName": "Financial Data",
+        "purpose": "Cascadia Mono dengan tabular numerals untuk Rupiah, persentase, nomor kontrak, tenor, dan hitungan baris."
+      }
+    },
+    "shadows": [
+      {
+        "name": "field-hairline",
+        "value": "0 1px 2px rgba(24,34,28,0.04)",
+        "purpose": "Memberi pemisahan halus pada field tanpa membuat panel terasa mengambang."
+      },
+      {
+        "name": "action-maroon",
+        "value": "0 6px 16px -10px var(--primary)",
+        "purpose": "Penegasan lembut khusus aksi primer."
+      },
+      {
+        "name": "dialog-operational",
+        "value": "0 24px 70px -30px rgba(24,34,28,0.6)",
+        "purpose": "Memisahkan dialog pembayaran dari buku besar di belakangnya."
+      }
+    ],
+    "motion": [
+      {
+        "name": "state-standard",
+        "value": "200ms ease",
+        "purpose": "Transisi warna, border, shadow, dan transform pada kontrol interaktif."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Durasi paksa untuk preferensi reduced motion, dengan iterasi dibatasi satu kali."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Aksi tunggal yang memajukan alur kontrak, pembayaran, atau laporan.",
+      "html": "<button class=\"ds-btn-primary\">Buat kontrak</button>",
+      "css": ".ds-btn-primary { height: 40px; display: inline-flex; align-items: center; justify-content: center; padding: 0 16px; border: 1px solid transparent; border-radius: 8px; background: var(--primary, #8a3040); color: var(--primary-foreground, #fff8f8); box-shadow: 0 6px 16px -10px var(--primary, #8a3040); font: 600 14px/1 var(--font-ui, 'Segoe UI Variable', 'Segoe UI', Arial, sans-serif); transition: background-color 200ms ease, box-shadow 200ms ease, transform 200ms ease; } .ds-btn-primary:hover { background: color-mix(in oklch, var(--primary, #8a3040), transparent 10%); } .ds-btn-primary:focus-visible { outline: 3px solid color-mix(in oklch, var(--ring, #8a3040), transparent 65%); outline-offset: 3px; } .ds-btn-primary:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Outline Action",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Aksi sekunder yang tetap terlihat pada baris jadwal tanpa bersaing dengan aksi primer.",
+      "html": "<button class=\"ds-btn-outline\">Catat bayar</button>",
+      "css": ".ds-btn-outline { height: 28px; display: inline-flex; align-items: center; justify-content: center; padding: 0 10px; border: 1px solid var(--border, #cfd7cf); border-radius: 8px; background: var(--background, #f3f5f2); color: var(--foreground, #18221c); font: 600 12.8px/1 var(--font-ui, 'Segoe UI Variable', 'Segoe UI', Arial, sans-serif); transition: background-color 200ms ease, border-color 200ms ease, transform 200ms ease; } .ds-btn-outline:hover { background: var(--muted, #e8ece7); } .ds-btn-outline:focus-visible { outline: 3px solid color-mix(in oklch, var(--ring, #8a3040), transparent 70%); outline-offset: 3px; } .ds-btn-outline:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Ledger Input",
+      "kind": "input",
+      "refersTo": "input-default",
+      "description": "Field data kontrak dan tanggal dengan angka tabular dan fokus maroon yang eksplisit.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">OTR kendaraan</span><input class=\"ds-input\" value=\"240000000\" /></label>",
+      "css": ".ds-field { display: grid; gap: 8px; color: var(--foreground, #18221c); font-family: var(--font-ui, 'Segoe UI Variable', 'Segoe UI', Arial, sans-serif); } .ds-field-label { font-size: 14px; font-weight: 600; } .ds-input { width: 100%; height: 40px; padding: 0 12px; border: 1px solid var(--input, #c3cdc4); border-radius: 8px; background: var(--background, #f3f5f2); color: var(--foreground, #18221c); box-shadow: 0 1px 2px rgba(24,34,28,0.04); font: 400 14px/1 var(--font-data, 'Cascadia Mono', Consolas, monospace); font-variant-numeric: tabular-nums; transition: border-color 200ms ease, box-shadow 200ms ease; } .ds-input:hover { border-color: var(--foreground, #18221c); } .ds-input:focus-visible { border-color: var(--ring, #8a3040); outline: 3px solid color-mix(in oklch, var(--ring, #8a3040), transparent 80%); outline-offset: 0; }"
+    },
+    {
+      "name": "Main Navigation",
+      "kind": "nav",
+      "refersTo": "navigation-primary",
+      "description": "Navigasi dua tujuan yang ringkas; state aktif memakai blok forest ink, bukan garis dekoratif.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Navigasi utama\"><a class=\"ds-nav-link ds-nav-link-active\" href=\"#\">Kontrak</a><a class=\"ds-nav-link\" href=\"#\">Laporan</a></nav>",
+      "css": ".ds-nav { display: inline-flex; align-items: center; gap: 4px; font-family: var(--font-ui, 'Segoe UI Variable', 'Segoe UI', Arial, sans-serif); } .ds-nav-link { padding: 8px 12px; border-radius: 8px; color: var(--muted-foreground, #5b685f); font-size: 14px; font-weight: 500; text-decoration: none; transition: color 200ms ease, background-color 200ms ease; } .ds-nav-link:hover { background: var(--muted, #e8ece7); color: var(--foreground, #18221c); } .ds-nav-link:focus-visible { outline: 3px solid color-mix(in oklch, var(--ring, #8a3040), transparent 70%); outline-offset: 3px; } .ds-nav-link-active { background: var(--foreground, #18221c); color: var(--background, #f3f5f2); }"
+    },
+    {
+      "name": "Status Badge",
+      "kind": "chip",
+      "refersTo": "badge-status",
+      "description": "Status angsuran selalu menyertakan label Bahasa Indonesia; warna hanya memperkuat makna.",
+      "html": "<div class=\"ds-badges\"><span class=\"ds-badge ds-badge-success\">Lunas</span><span class=\"ds-badge ds-badge-warning\">Jatuh tempo</span><span class=\"ds-badge ds-badge-danger\">Terlambat</span><span class=\"ds-badge ds-badge-info\">Akan datang</span></div>",
+      "css": ".ds-badges { display: flex; flex-wrap: wrap; gap: 8px; font-family: var(--font-ui, 'Segoe UI Variable', 'Segoe UI', Arial, sans-serif); } .ds-badge { min-height: 24px; display: inline-flex; align-items: center; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; } .ds-badge-success { background: color-mix(in srgb, var(--success, #277047) 12%, transparent); color: var(--success, #277047); } .ds-badge-warning { background: color-mix(in srgb, var(--warning, #d99a35) 14%, transparent); color: var(--warning-foreground, #745019); } .ds-badge-danger { background: color-mix(in srgb, var(--destructive, #b42335) 10%, transparent); color: var(--destructive, #b42335); } .ds-badge-info { background: color-mix(in srgb, var(--info, #346a7a) 12%, transparent); color: var(--info, #346a7a); }"
+    },
+    {
+      "name": "Ledger Card",
+      "kind": "card",
+      "refersTo": "card-ledger",
+      "description": "Kontainer mineral dengan aturan tipis dan sudut terkontrol untuk form, snapshot, dan laporan.",
+      "html": "<section class=\"ds-card\"><header class=\"ds-card-header\"><h2>Ringkasan pembiayaan</h2><p>Snapshot nilai yang disimpan saat kontrak dibuat.</p></header><div class=\"ds-card-content\"><span>Angsuran dasar per bulan</span><strong>Rp12.907.000</strong></div></section>",
+      "css": ".ds-card { overflow: hidden; border: 1px solid var(--border, #cfd7cf); border-radius: 16px; background: var(--card, #fbfcfa); color: var(--card-foreground, #18221c); font-family: var(--font-ui, 'Segoe UI Variable', 'Segoe UI', Arial, sans-serif); } .ds-card-header { padding: 20px 20px 18px; border-bottom: 1px solid var(--border, #cfd7cf); } .ds-card-header h2 { margin: 0; font-size: 18px; line-height: 1.35; letter-spacing: -0.02em; } .ds-card-header p { margin: 6px 0 0; color: var(--muted-foreground, #5b685f); font-size: 14px; line-height: 24px; } .ds-card-content { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 20px; font-size: 14px; } .ds-card-content span { color: var(--muted-foreground, #5b685f); } .ds-card-content strong { color: var(--primary, #8a3040); font-family: var(--font-data, 'Cascadia Mono', Consolas, monospace); font-size: 20px; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }"
+    },
+    {
+      "name": "Installment Ledger",
+      "kind": "custom",
+      "refersTo": "table-installments",
+      "description": "Jadwal angsuran sebagai buku besar lebar yang tetap utuh dan bergulir horizontal pada viewport sempit.",
+      "html": "<div class=\"ds-table-scroll\"><table class=\"ds-table\"><thead><tr><th>No.</th><th>Jatuh tempo</th><th>Nominal</th><th>Status</th></tr></thead><tbody><tr><td class=\"ds-data\">06</td><td>25 Jun 2024</td><td class=\"ds-data\">Rp12.907.000</td><td><span class=\"ds-table-badge\">Terlambat</span></td></tr></tbody></table></div>",
+      "css": ".ds-table-scroll { max-width: 100%; overflow-x: auto; border: 1px solid var(--border, #cfd7cf); border-radius: 16px; background: var(--card, #fbfcfa); } .ds-table { width: 100%; min-width: 680px; border-collapse: collapse; color: var(--foreground, #18221c); font: 400 14px/1.4 var(--font-ui, 'Segoe UI Variable', 'Segoe UI', Arial, sans-serif); } .ds-table th { height: 44px; padding: 0 16px; border-bottom: 1px solid var(--border, #cfd7cf); background: color-mix(in srgb, var(--muted, #e8ece7) 55%, transparent); color: var(--muted-foreground, #5b685f); font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-align: left; text-transform: uppercase; } .ds-table td { padding: 14px 16px; border-bottom: 1px solid var(--border, #cfd7cf); } .ds-table tbody tr { transition: background-color 200ms ease; } .ds-table tbody tr:hover { background: color-mix(in srgb, var(--muted, #e8ece7) 35%, transparent); } .ds-data { font-family: var(--font-data, 'Cascadia Mono', Consolas, monospace); font-variant-numeric: tabular-nums; font-weight: 600; text-align: right; } .ds-table-badge { display: inline-flex; min-height: 24px; align-items: center; padding: 2px 10px; border-radius: 999px; background: color-mix(in srgb, var(--destructive, #b42335) 10%, transparent); color: var(--destructive, #b42335); font-size: 12px; font-weight: 600; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Buku Besar Kontrak",
+    "overview": "IMS Finance tampil sebagai buku besar kontrak yang hidup: tenang, presisi, dan mudah ditelusuri, bukan dashboard kartu metrik yang generik. Mineral white membentuk kanvas, forest ink menjadi struktur dan identitas, sementara maroon dipakai hemat untuk aksi serta angka yang perlu perhatian. Hierarki mengikuti pekerjaan staf finance: kenali identitas kontrak, verifikasi snapshot pembiayaan, tindak lanjuti jadwal atau pembayaran, lalu baca laporan operasional. Garis ledger tipis, sudut terkontrol, dan numeralia tabular menjaga hubungan antarangka tetap jelas pada desktop maupun layar 390px.",
+    "keyCharacteristics": [
+      "Kanvas mineral white dengan forest ink sebagai struktur utama.",
+      "Maroon disiplin untuk aksi primer dan emphasis finansial.",
+      "Angka finansial, nomor kontrak, tenor, dan hitungan memakai tabular numerals.",
+      "Garis ledger tipis dan sudut 8–16px menggantikan dekorasi dashboard.",
+      "Urutan kerja: identity spine, snapshot pembiayaan, jadwal atau pembayaran, lalu laporan.",
+      "Tabel lebar dipertahankan utuh melalui overflow horizontal pada layar kecil."
+    ],
+    "rules": [
+      {
+        "name": "The Maroon Discipline Rule",
+        "body": "Maroon menandai aksi primer dan nilai yang butuh perhatian; ia tidak menjadi warna latar dominan.",
+        "section": "colors"
+      },
+      {
+        "name": "The Traceable Numeral Rule",
+        "body": "Semua nilai Rupiah, persentase, nomor kontrak, tenor, dan hitungan baris memakai font data dengan tabular numerals.",
+        "section": "typography"
+      },
+      {
+        "name": "The Ledger Before Lift Rule",
+        "body": "Gunakan border, divider, dan tonal layering untuk struktur; shadow kuat hanya untuk dialog yang benar-benar naik di atas konteks kerja.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Wide Schedule Rule",
+        "body": "Jadwal dan tabel laporan tidak kehilangan kolom penting pada mobile; isolasikan lebar minimum 680px di dalam overflow-x-auto.",
+        "section": "layout"
+      }
+    ],
+    "dos": [
+      "Do pertahankan urutan identity spine → snapshot pembiayaan → jadwal/pembayaran → laporan operasional.",
+      "Do gunakan Bahasa Indonesia yang profesional, langsung, dan operasional.",
+      "Do gunakan label status yang terbaca; warna tidak boleh menjadi satu-satunya pembeda.",
+      "Do pertahankan fokus keyboard yang terlihat dan input dengan label eksplisit.",
+      "Do gunakan radius 8px untuk kontrol dan 16px untuk kontainer utama."
+    ],
+    "donts": [
+      "Don't mengubah IMS Finance menjadi dashboard generik berisi grid kartu metrik yang terputus dari alur kontrak.",
+      "Don't memakai maroon sebagai dekorasi luas atau memberi warna berbeda pada setiap angka.",
+      "Don't menyembunyikan kolom finansial penting untuk memaksa tabel masuk ke layar mobile.",
+      "Don't menambahkan shadow besar pada kartu yang diam; kedalaman utama berasal dari aturan ledger dan perbedaan tonal.",
+      "Don't memakai sudut berlebihan atau bentuk pill selain badge status."
+    ]
+  }
+}
