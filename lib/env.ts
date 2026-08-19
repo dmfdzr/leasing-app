@@ -9,7 +9,7 @@ export function getDataSource(): DataSource {
 
   if (!configured) {
     if (process.env.NODE_ENV === "production") {
-      throw new Error("DATA_SOURCE wajib diatur ke prisma pada production.")
+      throw new Error("DATA_SOURCE wajib diatur pada production.")
     }
 
     return "memory"
@@ -18,10 +18,6 @@ export function getDataSource(): DataSource {
   const parsed = dataSourceSchema.safeParse(configured)
   if (!parsed.success) {
     throw new Error("DATA_SOURCE harus bernilai memory atau prisma.")
-  }
-
-  if (process.env.NODE_ENV === "production" && parsed.data !== "prisma") {
-    throw new Error("Production wajib menggunakan DATA_SOURCE=prisma.")
   }
 
   if (

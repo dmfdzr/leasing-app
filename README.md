@@ -4,7 +4,7 @@ Aplikasi leasing kendaraan berbasis Next.js untuk membuat kontrak pembiayaan, me
 
 ## Menjalankan mode demo
 
-Mode development menggunakan repository in-memory dan tidak memerlukan Supabase. Data kembali ke seed setiap proses server dimulai ulang.
+Mode demo menggunakan repository in-memory dan tidak memerlukan Supabase. Data kembali ke seed setiap proses server dimulai ulang.
 
 ```bash
 npm install
@@ -24,8 +24,10 @@ APP_TIME_ZONE="Asia/Jakarta"
 
 Nilai sumber data:
 
-- `memory`: demo volatil tanpa database;
-- `prisma`: PostgreSQL melalui Prisma. Mode production wajib menggunakan nilai ini.
+- `memory`: demo volatil tanpa database, termasuk untuk preview production seperti Vercel;
+- `prisma`: PostgreSQL melalui Prisma untuk data production yang persisten.
+
+Pada production, `DATA_SOURCE` wajib diatur secara eksplisit. Untuk demo Vercel, tambahkan environment variable `DATA_SOURCE=memory`. Setiap instance serverless memiliki memory sendiri, sehingga kontrak atau pembayaran baru dapat hilang saat cold start dan tidak dijamin konsisten antar-request.
 
 Untuk Supabase, isi `DATABASE_URL` dengan pooled runtime connection dan `DIRECT_URL` dengan direct connection untuk Prisma CLI. Jangan memakai prefix `NEXT_PUBLIC_` pada kredensial database.
 
