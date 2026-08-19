@@ -34,3 +34,17 @@ pnpm-debug.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# ai skills
+.agents
+.aider-desk
+skills-lock.json
+
+# documentation
+/docs
+ARCHITECTURE.md
+DESIGN.md
+PRD.md
+PRODUCT.md
+RULES.md
+SCHEME.md
