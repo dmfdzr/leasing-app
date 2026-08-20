@@ -2,6 +2,7 @@ import Link from "next/link"
 import { Landmark } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
 import { NavLink } from "./nav-link"
+import { ThemeToggle } from "./theme-toggle"
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const isDemo = process.env.DATA_SOURCE !== "prisma"
@@ -38,12 +39,26 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <NavLink href="/contracts">Kontrak</NavLink>
               <NavLink href="/reports">Laporan</NavLink>
             </nav>
+            {/* #6 FIX: dark mode toggle */}
+            <ThemeToggle />
           </div>
         </div>
       </header>
       <main className="mx-auto w-full max-w-[100vw] min-w-0 overflow-x-clip px-4 py-7 md:max-w-7xl md:px-6 md:py-10">
         {children}
       </main>
+      <footer className="border-t">
+        <div className="mx-auto flex w-full max-w-[100vw] items-center justify-between gap-4 px-4 py-4 text-xs text-muted-foreground md:max-w-7xl md:px-6">
+          <span>© {new Date().getFullYear()} IMS Finance</span>
+          <span className="hidden sm:block">
+            Tekan{" "}
+            <kbd className="rounded border border-border bg-muted px-1.5 py-0.5 font-mono text-[0.7rem] font-medium">
+              D
+            </kbd>
+            {" "}untuk ganti tema
+          </span>
+        </div>
+      </footer>
     </div>
   )
 }

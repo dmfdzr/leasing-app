@@ -79,7 +79,14 @@ export function InstallmentTable({
                     {row.payment ? (
                       formatDate(row.payment.paidAt)
                     ) : (
-                      <span className="text-muted-foreground">—</span>
+                      // #7 FIX: tooltip menjelaskan kolom kosong
+                      <span
+                        className="text-muted-foreground"
+                        title="Belum ada pembayaran tercatat"
+                        aria-label="Belum dibayar"
+                      >
+                        —
+                      </span>
                     )}
                   </TableCell>
                   <TableCell className="text-right">

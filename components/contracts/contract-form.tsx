@@ -90,8 +90,8 @@ export function ContractForm() {
           </Field>
           <Field
             id="otr"
-            label="OTR kendaraan"
-            hint="Masukkan Rupiah tanpa pemisah."
+            label="OTR kendaraan (Rp)"
+            hint="Contoh: 240000000 untuk Rp240.000.000"
             error={errors?.otr}
           >
             <Input

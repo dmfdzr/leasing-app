@@ -1,3 +1,4 @@
+import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { ArrowLeft, CalendarDays, CarFront } from "lucide-react"
 import Link from "next/link"
@@ -10,6 +11,16 @@ import { formatDate } from "@/lib/format"
 import { getRepository } from "@/repositories"
 
 export const dynamic = "force-dynamic"
+
+// #5 FIX: dynamic title per kontrak
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ contractNo: string }>
+}): Promise<Metadata> {
+  const { contractNo } = await params
+  return { title: decodeURIComponent(contractNo) }
+}
 
 export default async function ContractDetailPage({
   params,
